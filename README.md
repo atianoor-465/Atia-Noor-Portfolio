@@ -45,7 +45,7 @@ Atia-Noor-Portfolio/
 
 ## 🚀 Live Demo
 
-🔗 **[View My Live Portfolio](https://YOUR-USERNAME.github.io/Atia-Noor-Portfolio/)**
+🔗 **[View My Live Portfolio](https://atianoor-465.github.io/Atia-Noor-Portfolio/))**
 
 > Replace `YOUR-USERNAME` with your GitHub username after enabling GitHub Pages.
 
